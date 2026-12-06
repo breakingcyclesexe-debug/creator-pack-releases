@@ -1,8 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Creator Pack updates</title>
-    <description>Updates for Creator Pack. No update yet.</description>
-    <language>en</language>
-  </channel>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Creator Pack</title>
+        <item>
+            <title>1.0.34</title>
+            <pubDate>Sun, 06 Dec 2026 09:06:23 +0100</pubDate>
+            <sparkle:version>1.0.34</sparkle:version>
+            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Creator Pack 1.0.34</h2>
+<ul>
+<li>New subtitle style, Keynote: white words on the left that light up as you say them, with the key word bigger. Its shape changes with what you say, for example a number set big with its unit under it, or a list of three that comes in one line at a time.</li>
+<li>Every Subtitles control now follows the style you pick. If a style can't do something, that control is greyed out and one line says why.</li>
+<li>A second subtitle line in another language now sits under every line, not only some of them. When the translation would just repeat the words you said, there is no second line.</li>
+<li>Subtitles placed at the top now stay out of Instagram's top bar, and animations stay clear of the buttons down the right side.</li>
+<li>Ask the chat for an animation and it makes a calm, Apple keynote style one by default: your own words set big, or your real numbers on a card. You can add your own pictures, such as logos, by attaching them to your chat message.</li>
+<li>Montage: Record a voiceover now works. The first time, your Mac asks to use the microphone.</li>
+<li>Read a script is gone from the Add step. It didn't change your edit.</li>
+<li>On a narrow window, the Style step's Where and Words at a time tiles no longer overlap or cut off words.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.34/Creator-Pack-1.0.34.zip" length="335118479" type="application/octet-stream" sparkle:edSignature="zezDkCdD8l0SDAu9KbZ383bAV+wrAe3+TrchvcSVbF+y1DTM/bwHfuVWDy/JzPgcZu2BLeQYex7UItOuWt0QDQ=="/>
+        </item>
+    </channel>
 </rss>
