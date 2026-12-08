@@ -3,6 +3,33 @@
     <channel>
         <title>Creator Pack</title>
         <item>
+            <title>1.0.37</title>
+            <pubDate>Mon, 07 Dec 2026 23:57:35 +0100</pubDate>
+            <sparkle:version>1.0.37</sparkle:version>
+            <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Creator Pack 1.0.37</h2>
+<ul>
+<li>New app icon.</li>
+<li>The Cantonese line is easier to read: white on Keynote, and bigger when your subtitles are small.</li>
+<li>Animations no longer sit in a dark see-through box.</li>
+<li>Style shows a progress bar while it makes your samples, and the Soft, Clean and Bold samples no longer turn grey after a size change.</li>
+<li>Studio voice: a switch beside Sound effects that makes your voice sound like a podcast studio. Off unless you turn it on.</li>
+<li>Sony clips with sound on one side only now play on both sides.</li>
+<li>On Cut, a word you click to cut stays cut.</li>
+<li>Export to Edits: the Cantonese line now matches the style of your English subtitles.</li>
+<li>Export to Edits with Keynote subtitles: Edits gets your video with the Keynote subtitles and the Cantonese line already in it, the same as your saved video.</li>
+<li>A clip you filmed with the phone held sideways is turned the right way up when you add it, and its tile says &quot;turned for you&quot;. The arrows turn it back.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.37.zip" length="335176042" type="application/octet-stream" sparkle:edSignature="nz4K0JOAtTnFWsiALD/bJkp6/Jr7dOKDBa3tl+OsHrBvRHBaauKUs0Jf7vJewvbWDrSJKOvDoyHIsTZBO4VUCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator%20Pack1.0.37-1.0.35.delta" sparkle:deltaFrom="1.0.35" length="2775182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rvdgbeaGhjp0JwPfN3oDAIJYZxJaDnhkdnnIhF1PQSRwH8SIoYkJPq2fXBs2q/6BfpX+6oP28GhVg9kTeX9YBg=="/>
+                <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator%20Pack1.0.37-1.0.34.delta" sparkle:deltaFrom="1.0.34" length="3032998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cpcwzKmBMt+5HIJpDXlG4adrwe8pfKpRgJFad5YKsJHdplf/S/lx2xgi36cDksMlHFOlGDpCLPCwpdskk1ZVCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.35</title>
             <pubDate>Sun, 06 Dec 2026 14:25:33 +0100</pubDate>
             <sparkle:version>1.0.35</sparkle:version>
@@ -18,7 +45,7 @@
 <li>Dragging Keynote subtitles now starts from where they are, instead of jumping to the top first.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.35/Creator-Pack-1.0.35.zip" length="335138377" type="application/octet-stream" sparkle:edSignature="cKlDQAqipzbiWfxX2FrjQwlON6znO66iz/v1xCYLAkn8GiDUw9IjmBHFOwdJr08twxrr6qP0pODSmsZ4pa8/CA=="/>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.35.zip" length="335138377" type="application/octet-stream" sparkle:edSignature="cKlDQAqipzbiWfxX2FrjQwlON6znO66iz/v1xCYLAkn8GiDUw9IjmBHFOwdJr08twxrr6qP0pODSmsZ4pa8/CA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.35/Creator%20Pack1.0.35-1.0.34.delta" sparkle:deltaFrom="1.0.34" length="627478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fBufEQaa1HShqyXki0mjvnqImrDnb6rnWoEjTqXrQU7GGMmCJ4H8nDaPK4aEx+oXRUK00ImedE9czqVOS54VAg=="/>
             </sparkle:deltas>
@@ -42,7 +69,7 @@
 <li>On a narrow window, the Style step's Where and Words at a time tiles no longer overlap or cut off words.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.35/Creator-Pack-1.0.34.zip" length="335118479" type="application/octet-stream" sparkle:edSignature="zezDkCdD8l0SDAu9KbZ383bAV+wrAe3+TrchvcSVbF+y1DTM/bwHfuVWDy/JzPgcZu2BLeQYex7UItOuWt0QDQ=="/>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.34.zip" length="335118479" type="application/octet-stream" sparkle:edSignature="zezDkCdD8l0SDAu9KbZ383bAV+wrAe3+TrchvcSVbF+y1DTM/bwHfuVWDy/JzPgcZu2BLeQYex7UItOuWt0QDQ=="/>
         </item>
     </channel>
 </rss>
