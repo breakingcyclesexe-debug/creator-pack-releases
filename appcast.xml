@@ -3,6 +3,31 @@
     <channel>
         <title>Creator Pack</title>
         <item>
+            <title>1.0.44</title>
+            <pubDate>Tue, 08 Dec 2026 22:09:10 +0100</pubDate>
+            <sparkle:version>1.0.44</sparkle:version>
+            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Creator Pack 1.0.44</h2>
+<ul>
+<li>A word you put back on Cut stays in your video, even when the speech model hears it as something else.</li>
+<li>A word you fix with Fix this one stays in the cut, and Fix the word can join two heard words into one (&quot;seen her&quot; becomes &quot;Xena&quot;).</li>
+<li>Every video ends properly. It holds about a second after your last word, then fades out.</li>
+<li>Pictures, photos and clips sit on your video as cards, with you still playing round them. No blurred background behind them, and nothing fills the whole screen unless you ask.</li>
+<li>The chat&#x27;s animations land on the words your cut keeps, use your own photos and footage, and can sit behind you like a series title.</li>
+<li>Each story keeps its own pictures and animations, so switching stories no longer mixes them.</li>
+<li>Montage and the Story Studio preview are out of this version. The app is for videos where you talk.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator-Pack-1.0.44.zip" length="335443698" type="application/octet-stream" sparkle:edSignature="Y/KGvvuEEEBYn9w2YowPCl91UHfLAVbEpfAcJr3qiaY6Gli8h0fAxyIKYfk00Fd0jaR4y7gcA1XIAYVd348gCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator.Pack1.0.44-1.0.37.delta" sparkle:deltaFrom="1.0.37" length="3482922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n3+OTIRHFBHlnhLHE5LherZy0z0J9gOa5e7jmGsEhgKCigAz2EjxjfW4z67+sik0VWx9PFIHm4B1AIofagSTAw=="/>
+                <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator.Pack1.0.44-1.0.35.delta" sparkle:deltaFrom="1.0.35" length="2833702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GsW1k2YrT1YZsmkaPUE5vPBIv64G2WEXei8SAbeHIvEWhKNraidDp7prjInkeDBA40xpjepIEPPvBRMfoA6fAA=="/>
+                <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator.Pack1.0.44-1.0.34.delta" sparkle:deltaFrom="1.0.34" length="3083574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aQQR910rMZqfsTv+QCpr0XnloG3afXi8uIAtcvagiTPI/6ARUcHFqYMq8XFO89dX5yxP/MYPjTJjI18YV610BA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.37</title>
             <pubDate>Mon, 07 Dec 2026 23:57:35 +0100</pubDate>
             <sparkle:version>1.0.37</sparkle:version>
@@ -23,7 +48,7 @@
 <li>A clip you filmed with the phone held sideways is turned the right way up when you add it, and its tile says &quot;turned for you&quot;. The arrows turn it back.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.37.zip" length="335176042" type="application/octet-stream" sparkle:edSignature="nz4K0JOAtTnFWsiALD/bJkp6/Jr7dOKDBa3tl+OsHrBvRHBaauKUs0Jf7vJewvbWDrSJKOvDoyHIsTZBO4VUCg=="/>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator-Pack-1.0.37.zip" length="335176042" type="application/octet-stream" sparkle:edSignature="nz4K0JOAtTnFWsiALD/bJkp6/Jr7dOKDBa3tl+OsHrBvRHBaauKUs0Jf7vJewvbWDrSJKOvDoyHIsTZBO4VUCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator%20Pack1.0.37-1.0.35.delta" sparkle:deltaFrom="1.0.35" length="2775182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rvdgbeaGhjp0JwPfN3oDAIJYZxJaDnhkdnnIhF1PQSRwH8SIoYkJPq2fXBs2q/6BfpX+6oP28GhVg9kTeX9YBg=="/>
                 <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator%20Pack1.0.37-1.0.34.delta" sparkle:deltaFrom="1.0.34" length="3032998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cpcwzKmBMt+5HIJpDXlG4adrwe8pfKpRgJFad5YKsJHdplf/S/lx2xgi36cDksMlHFOlGDpCLPCwpdskk1ZVCA=="/>
@@ -45,31 +70,10 @@
 <li>Dragging Keynote subtitles now starts from where they are, instead of jumping to the top first.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.35.zip" length="335138377" type="application/octet-stream" sparkle:edSignature="cKlDQAqipzbiWfxX2FrjQwlON6znO66iz/v1xCYLAkn8GiDUw9IjmBHFOwdJr08twxrr6qP0pODSmsZ4pa8/CA=="/>
+            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.44/Creator-Pack-1.0.35.zip" length="335138377" type="application/octet-stream" sparkle:edSignature="cKlDQAqipzbiWfxX2FrjQwlON6znO66iz/v1xCYLAkn8GiDUw9IjmBHFOwdJr08twxrr6qP0pODSmsZ4pa8/CA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.35/Creator%20Pack1.0.35-1.0.34.delta" sparkle:deltaFrom="1.0.34" length="627478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fBufEQaa1HShqyXki0mjvnqImrDnb6rnWoEjTqXrQU7GGMmCJ4H8nDaPK4aEx+oXRUK00ImedE9czqVOS54VAg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.34</title>
-            <pubDate>Sun, 06 Dec 2026 09:06:23 +0100</pubDate>
-            <sparkle:version>1.0.34</sparkle:version>
-            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Creator Pack 1.0.34</h2>
-<ul>
-<li>New subtitle style, Keynote: white words on the left that light up as you say them, with the key word bigger. Its shape changes with what you say, for example a number set big with its unit under it, or a list of three that comes in one line at a time.</li>
-<li>Every Subtitles control now follows the style you pick. If a style can't do something, that control is greyed out and one line says why.</li>
-<li>A second subtitle line in another language now sits under every line, not only some of them. When the translation would just repeat the words you said, there is no second line.</li>
-<li>Subtitles placed at the top now stay out of Instagram's top bar, and animations stay clear of the buttons down the right side.</li>
-<li>Ask the chat for an animation and it makes a calm, Apple keynote style one by default: your own words set big, or your real numbers on a card. You can add your own pictures, such as logos, by attaching them to your chat message.</li>
-<li>Montage: Record a voiceover now works. The first time, your Mac asks to use the microphone.</li>
-<li>Read a script is gone from the Add step. It didn't change your edit.</li>
-<li>On a narrow window, the Style step's Where and Words at a time tiles no longer overlap or cut off words.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/breakingcyclesexe-debug/creator-pack-releases/releases/download/v1.0.37/Creator-Pack-1.0.34.zip" length="335118479" type="application/octet-stream" sparkle:edSignature="zezDkCdD8l0SDAu9KbZ383bAV+wrAe3+TrchvcSVbF+y1DTM/bwHfuVWDy/JzPgcZu2BLeQYex7UItOuWt0QDQ=="/>
         </item>
     </channel>
 </rss>
